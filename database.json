@@ -33,7 +33,7 @@
   "daily_usage": {
     "7249511572": {
       "date": "2026-12-13",
-      "count": 3
+      "count": 4
     },
     "8052864919": {
       "date": "2026-08-12",
@@ -53,7 +53,7 @@
     }
   },
   "free_mode": false,
-  "total_files": 818,
+  "total_files": 819,
   "active_jobs": {
     "4457": {
       "user_id": "7249511572",
@@ -64,8 +64,8 @@
       "filename": "libcocosdenshion.so",
       "engine": "ghidra",
       "started": 1797142014.7519493,
-      "run_id": null,
-      "run_status": ""
+      "run_id": 49074999634,
+      "run_status": "completed"
     }
   }
 }
