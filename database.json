@@ -54,18 +54,5 @@
   },
   "free_mode": false,
   "total_files": 817,
-  "active_jobs": {
-    "4448": {
-      "user_id": "7249511572",
-      "username": "OpAbhi01",
-      "name": "OpAbhi\u270c\ufe0f",
-      "chat_id": "7249511572",
-      "message_id": 4448,
-      "filename": "M\u03c3vieB\u03c3x Pre\u043ciu\u043c v4.0.04.1127.03.apk",
-      "engine": "apktool",
-      "started": 1797137837.8107119,
-      "run_id": null,
-      "run_status": ""
-    }
-  }
+  "active_jobs": {}
 }
