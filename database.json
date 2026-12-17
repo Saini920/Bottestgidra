@@ -54,5 +54,18 @@
   },
   "free_mode": false,
   "total_files": 822,
-  "active_jobs": {}
+  "active_jobs": {
+    "4473": {
+      "user_id": "7249511572",
+      "username": "OpAbhi01",
+      "name": "OpAbhi\u270c\ufe0f",
+      "chat_id": "7249511572",
+      "message_id": 4473,
+      "filename": "Castle Crush_6.8.4_apks (1).apk",
+      "engine": "apktool",
+      "started": 1797506159.1216476,
+      "run_id": null,
+      "run_status": ""
+    }
+  }
 }
