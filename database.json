@@ -55,18 +55,6 @@
   "free_mode": false,
   "total_files": 827,
   "active_jobs": {
-    "4487": {
-      "user_id": "7249511572",
-      "username": "OpAbhi01",
-      "name": "OpAbhi\u270c\ufe0f",
-      "chat_id": "7249511572",
-      "message_id": 4487,
-      "filename": "webdav-provider-master.zip",
-      "engine": "apkbuild-gradle",
-      "started": 1798189381.3743906,
-      "run_id": 51759756734,
-      "run_status": "in_progress"
-    },
     "4490": {
       "user_id": "7249511572",
       "username": "OpAbhi01",
@@ -76,8 +64,8 @@
       "filename": "webdav-provider-master.zip",
       "engine": "apkbuild-manual",
       "started": 1798189504.3958619,
-      "run_id": null,
-      "run_status": ""
+      "run_id": 51760021423,
+      "run_status": "completed"
     }
   }
 }
