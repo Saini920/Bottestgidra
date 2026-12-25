@@ -33,7 +33,7 @@
   "daily_usage": {
     "7249511572": {
       "date": "2026-12-25",
-      "count": 2
+      "count": 3
     },
     "8052864919": {
       "date": "2026-08-12",
@@ -53,7 +53,7 @@
     }
   },
   "free_mode": false,
-  "total_files": 826,
+  "total_files": 827,
   "active_jobs": {
     "4487": {
       "user_id": "7249511572",
@@ -64,8 +64,8 @@
       "filename": "webdav-provider-master.zip",
       "engine": "apkbuild-gradle",
       "started": 1798189381.3743906,
-      "run_id": null,
-      "run_status": ""
+      "run_id": 51759756734,
+      "run_status": "in_progress"
     }
   }
 }
