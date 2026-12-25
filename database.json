@@ -64,20 +64,8 @@
       "filename": "tgdrive-android-v4.2.12.zip",
       "engine": "reamcp",
       "started": 1798197619.5889392,
-      "run_id": null,
-      "run_status": ""
-    },
-    "4520": {
-      "user_id": "7249511572",
-      "username": "OpAbhi01",
-      "name": "OpAbhi\u270c\ufe0f",
-      "chat_id": "7249511572",
-      "message_id": 4520,
-      "filename": "tgdrive-android-v4.2.12.zip",
-      "engine": "apkbuild-gradle",
-      "started": 1798197639.3435757,
-      "run_id": null,
-      "run_status": ""
+      "run_id": 51776925418,
+      "run_status": "in_progress"
     }
   }
 }
