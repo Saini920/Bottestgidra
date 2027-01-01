@@ -57,18 +57,6 @@
   "free_mode": false,
   "total_files": 843,
   "active_jobs": {
-    "4581": {
-      "user_id": "7249511572",
-      "username": "OpAbhi01",
-      "name": "OpAbhi\u270c\ufe0f",
-      "chat_id": "7249511572",
-      "message_id": 4581,
-      "filename": "FileLocker-APK-Build.zip",
-      "engine": "apkbuild-gradle",
-      "started": 1798833494.2409265,
-      "run_id": 53191481840,
-      "run_status": "in_progress"
-    },
     "4583": {
       "user_id": "7249511572",
       "username": "OpAbhi01",
@@ -78,8 +66,8 @@
       "filename": "FileLocker-APK-Build.zip",
       "engine": "apkbuild-gradle",
       "started": 1798833719.2220268,
-      "run_id": null,
-      "run_status": ""
+      "run_id": 53191942807,
+      "run_status": "completed"
     }
   }
 }
