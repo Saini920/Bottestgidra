@@ -56,18 +56,5 @@
   },
   "free_mode": false,
   "total_files": 856,
-  "active_jobs": {
-    "4634": {
-      "user_id": "7249511572",
-      "username": "OpAbhi01",
-      "name": "OpAbhi\u270c\ufe0f",
-      "chat_id": "7249511572",
-      "message_id": 4634,
-      "filename": "FileLocker-MM-Updated.zip",
-      "engine": "apkbuild-gradle",
-      "started": 1798881873.2089603,
-      "run_id": null,
-      "run_status": ""
-    }
-  }
+  "active_jobs": {}
 }
