@@ -35,7 +35,7 @@
   "daily_usage": {
     "7249511572": {
       "date": "2027-01-02",
-      "count": 10
+      "count": 11
     },
     "8052864919": {
       "date": "2026-08-12",
@@ -55,7 +55,7 @@
     }
   },
   "free_mode": false,
-  "total_files": 854,
+  "total_files": 855,
   "active_jobs": {
     "4627": {
       "user_id": "7249511572",
@@ -66,8 +66,8 @@
       "filename": "FileLocker-APK-Build.zip",
       "engine": "apkbuild-gradle",
       "started": 1798879911.8610163,
-      "run_id": null,
-      "run_status": ""
+      "run_id": 53274678992,
+      "run_status": "in_progress"
     }
   }
 }
